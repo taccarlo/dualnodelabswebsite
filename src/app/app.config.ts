@@ -5,6 +5,7 @@ import { PrivacyPolicyComponent } from './privacypolicy/privacypolicy';
 import { CodeArenaComponent } from './codearena/codearena';
 import { DesignPatternsComponent } from './design-patterns/design-patterns';
 import { ExercisesComponent } from './exercises/exercises';
+import { BackendComponent } from './backend/backend';
 import { SingletonComponent } from './singleton/singleton';
 import { BuilderComponent } from './builder/builder';
 import { FactoryMethodComponent } from './factory-method/factory-method';
@@ -44,6 +45,7 @@ const routes: Routes = [
   { path: 'privacypolicy', component: PrivacyPolicyComponent },
   { path: 'codearena', component: CodeArenaComponent },
   { path: 'design-patterns', component: DesignPatternsComponent },
+  { path: 'backend', component: BackendComponent },
   { path: 'design-patterns/singleton', component: SingletonComponent },
   { path: 'design-patterns/builder', component: BuilderComponent },
   { path: 'design-patterns/factory-method', component: FactoryMethodComponent },

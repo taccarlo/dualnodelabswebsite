@@ -151,6 +151,15 @@
     <mobile:mobile/>
   </url>
   
+  <!-- Backend -->
+  <url>
+    <loc>https://dualnodelabs.web.app/backend</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <mobile:mobile/>
+  </url>
+
   <!-- Exercises -->
   <url>
     <loc>https://dualnodelabs.web.app/exercises</loc>

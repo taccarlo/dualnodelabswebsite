@@ -60,6 +60,7 @@
 
 .content-section .arena-card .body-lg {
   color: var(--text-secondary);
+  flex: 1;
 }
 
 .content-section .arena-card .arena-btn {
@@ -76,14 +77,17 @@
   transform: translateY(-4px);
 }
 
-.grid-2 {
+.grid-3 {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: var(--space-xl);
   margin: 0 auto;
 }
 
 .arena-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
   padding: var(--space-xl) var(--space-lg);
   text-decoration: none;
@@ -151,7 +155,7 @@
     min-height: 100dvh;
   }
 
-  .grid-2 {
+  .grid-3 {
     grid-template-columns: 1fr;
   }
 

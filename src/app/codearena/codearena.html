@@ -10,11 +10,17 @@
 
   <section class="content-section">
     <div class="content-container section-padding">
-      <div class="grid-2">
+      <div class="grid-3">
         <a routerLink="/design-patterns" class="mat-card arena-card">
           <div class="arena-card-icon">🏗️</div>
           <h2 class="heading-md">{{ 'codearena.designPatterns' | translate }}</h2>
           <p class="body-lg">{{ 'codearena.designPatternsDesc' | translate }}</p>
+          <span class="mat-btn mat-btn-filled arena-btn">{{ 'codearena.enterBtn' | translate }}</span>
+        </a>
+        <a routerLink="/backend" class="mat-card arena-card">
+          <div class="arena-card-icon">🗄️</div>
+          <h2 class="heading-md">{{ 'codearena.backend' | translate }}</h2>
+          <p class="body-lg">{{ 'codearena.backendDesc' | translate }}</p>
           <span class="mat-btn mat-btn-filled arena-btn">{{ 'codearena.enterBtn' | translate }}</span>
         </a>
         <a routerLink="/exercises" class="mat-card arena-card">
